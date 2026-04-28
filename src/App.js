@@ -8,12 +8,12 @@ function Navbar() {
         <span className="logo-text">Olive</span>
       </div>
       <ul className="nav-links">
-        <li><a href="#">Solutions ▾</a></li>
-        <li><a href="#">Features</a></li>
-        <li><a href="#">Pricing</a></li>
-        <li><a href="#">Blog ▾</a></li>
-        <li><a href="#">Restaurants</a></li>
-        <li><a href="#">Food ▾</a></li>
+        <li><a href="/">Solutions ▾</a></li>
+        <li><a href="/">Features</a></li>
+        <li><a href="/">Pricing</a></li>
+        <li><a href="/">Blog ▾</a></li>
+        <li><a href="/">Restaurants</a></li>
+        <li><a href="/">Food ▾</a></li>
       </ul>
       <div className="nav-right">
         <button className="sign-in-btn">Sign in</button>
@@ -105,7 +105,7 @@ function App() {
         </p>
         <div className="cta-row">
           <button className="ios-btn">🍎 Download for iOS</button>
-          <a href="#" className="community-link">Join the Olive Community →</a>
+          <a href="/" className="community-link">Join the Olive Community →</a>
         </div>
         <PhoneMockup />
       </section>
